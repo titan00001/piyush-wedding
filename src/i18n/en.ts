@@ -133,6 +133,7 @@ export const en: Messages = {
     },
     landmarks: {
       asterGarden: 'Near Aster Garden Complex',
+      nesWorldSchool: 'NES World School',
     },
   },
   footer: {

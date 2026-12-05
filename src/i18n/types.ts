@@ -92,7 +92,7 @@ export interface Messages {
   places: {
     venues: { aryaSamaj: string; royalBanquet: string; rajbariBanquet: string }
     addresses: { bidhanSarani: string; kalaberia: string; bechuChatterjee: string }
-    landmarks: { asterGarden: string }
+    landmarks: { asterGarden: string; nesWorldSchool: string }
   }
   footer: {
     signoff: string

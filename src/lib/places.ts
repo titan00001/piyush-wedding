@@ -16,6 +16,7 @@ const ADDRESSES: Record<string, keyof Messages['places']['addresses']> = {
 
 const LANDMARKS: Record<string, keyof Messages['places']['landmarks']> = {
   'Near Aster Garden Complex': 'asterGarden',
+  'NES World School': 'nesWorldSchool',
 }
 
 export function localizeVenue(venue: string, t: Messages): string {

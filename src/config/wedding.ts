@@ -62,7 +62,7 @@ const ARYA_SAMAJ = {
 }
 
 const KALABERIA_ADDRESS = ['Reekjoyoni, Kalaberia, Kolkata – 700135 (Rajarhat)']
-const LANDMARK = 'Near Aster Garden Complex'
+const LANDMARK = 'Near Aster Garden Complex, Opposite NES World School'
 
 export const events: WeddingEvent[] = [
   {
